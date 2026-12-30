@@ -55,6 +55,17 @@ footer a{color:#ffe066}.quiz button{display:block;width:100%;text-align:left;bac
 .step-num{flex:0 0 44px;width:44px;height:44px;border-radius:50%;background:#e8ff47;color:#14201a;font-size:22px;font-weight:800;display:flex;align-items:center;justify-content:center;border:2px solid #14201a;margin-top:4px}
 .comic-step .panel{flex:0 0 200px;border:0;padding:0}.comic-step .panel svg{border:2px solid #14201a;border-radius:12px}
 .comic-step .panel img{border:2px solid #14201a;border-radius:12px;width:100%;height:auto;display:block}
+/* v24.1 flow-shot layout (BOSS 2026-12-30: images too small, blank space):
+   the step image sits on top, full card width, 16:10, cover-cropped —
+   no 200px side panel, no blank bars. Applies to the L3 flow sample only. */
+.flow-shot{display:block}
+.flow-shot .step-head{display:flex;align-items:center;gap:12px;margin-bottom:12px}
+.flow-shot .step-head h3{margin:0;font-size:22px}
+.flow-shot .step-head .step-num{margin-top:0}
+.flow-shot .shot{margin:0 0 14px}
+.flow-shot .shot img{display:block;width:100%;aspect-ratio:16/10;object-fit:cover;border:2px solid #14201a;border-radius:12px}
+.flow-shot .shot figcaption{font-size:14px;color:#54655a;margin-top:6px;line-height:1.5}
+.flow-shot .step-detail{padding-top:0}
 .detail-step h3{margin:0 0 6px;font-size:20px}
 .step-copy{background:#fff8ec;border:2px dashed #e07856;border-radius:10px;padding:10px 12px;font-size:15px;line-height:1.6;white-space:pre-wrap;margin:10px 0 0;font-family:inherit}
 .kit-card{background:#eef7f0;border:2px solid #2a9d8f;border-radius:14px;padding:16px;margin:16px 0}
