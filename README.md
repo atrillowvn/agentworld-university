@@ -94,3 +94,5 @@ subdomain (`https://<next>.agentworld.top/`).
   work reports) still sit at their L1/L3 URLs — the physical move to L5
   needs BOSS's decision; their related/next links no longer surface them
   from the wrong levels.
+
+Live: https://university.agentworld.top/ (Cloudflare Pages, deployed 2026-12-30)
