@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://university.agentworld.top/sitemap.xml
